@@ -1,0 +1,70 @@
+# GenClouds
+> GenClouds is a leading cloud computing and AI solutions provider specializing in AWS cloud services, digital transformation, and enterprise modernization.
+
+## Services
+- [AWS Cloud Management](/services/aws-cloud-management): Expert AWS cloud management services to enhance performance, security, and cost-efficiency
+- [AWS Migration](/services/aws-migration): Seamless migration from on-premise to AWS cloud with minimal downtime and maximum efficiency
+- [AWS Modernization](/services/aws-modernization): Transform legacy systems into cloud-native architectures using AWS services
+- [Data Analytics & AI/ML](/services/data-analytics): Unlock business insights with advanced data analytics services on AWS
+- [DevOps Automation & CI/CD](/services/devops-automation): Streamline development lifecycle with DevOps automation and CI/CD enablement
+- [Security & Compliance](/services/security-compliance): Enterprise-grade security practices and compliance standards to protect your business
+- [IoT Device Management](/services/iot-device-management): Comprehensive IoT device management and data processing services
+- [Disaster Recovery & Backup](/services/disaster-recovery): Ensure business continuity with our disaster recovery and backup solutions
+- [Serverless Web & API Development](/services/serverless-web-api): Build scalable, cost-effective serverless web and API backends
+- [Well-Architected Review & Optimization](/services/well-architected-review): Optimize your infrastructure for cost, performance, and security
+
+## Case Studies
+- [Alpha Plus - CI/CD Enablement](/case-studies/devops-automation-ci-cd-enablement): Helped Alpha Plus scale innovation with comprehensive DevOps automation over 12 months
+- [Accent Assist - AI-Driven Knowledge Management](/case-studies/ai-powered-chatbot-virtual-assistant): Delivered AI-powered chatbot and virtual assistant solutions leveraging AWS's cutting-edge AI services
+- [Electrafy - Real-Time Backup Power Management](/case-studies/iot-device-management-data-processing): Implemented IoT device management and data processing services for real-time backup power management
+- [HeyEd - Secure and Compliant Operations](/case-studies/security-compliance): Ensured secure and compliant operations on AWS with comprehensive security framework
+- [HeyMaid - Conversational AI for Service Bookings](/case-studies/ai-chatbot-maid): Transformed service bookings with conversational AI, creating intelligent booking systems
+- [Patrizia SE - AWS Infrastructure Modernization](/case-studies/aws-modernization): Transformed Patrizia's reporting workflows with comprehensive AWS infrastructure modernization
+- [PCR - AI/ML Development Services](/case-studies/ai-ml-development-services-aws): Delivered AWS-powered AI/ML solutions transforming business operations
+- [VerifiNow - Serverless Verification Platform](/case-studies/web-mobile-platform): Built scalable serverless verification and compliance platform
+- [CareCapture & TulioHealth - Automated AWS Infrastructure](/case-studies/carecapture-and-tuliohealth-fully-automated-aws-infrastructure): Implemented fully automated AWS infrastructure for healthcare data management
+- [Plastic AI - Eco-Friendly Product Advisor](/case-studies/eco-friendly-product-advisor-chatbot): Created AI-powered eco-friendly product advisor chatbot
+
+## Industries We Serve
+- [Healthcare & Life Sciences](/industries/healthcare): Digital transformation in healthcare enabling better patient care and regulatory compliance
+- [Software & Technology](/industries/software): Empowering tech companies with scalable infrastructure and cloud-native development
+- [Media, Entertainment & Sports](/industries/media): Streaming platforms and content delivery networks powered by high-performance cloud infrastructure
+- [Retail & E-commerce](/industries/retail): Tech-driven retail transformation with scalable e-commerce platforms
+- [Financial Services & Fintech](/industries/financial): Secure, compliant cloud solutions for financial institutions
+- [Manufacturing & Hardware](/industries/manufacturing): Cutting-edge hardware solutions with robust infrastructure
+
+## About
+- [Our Mission](/about): To empower organizations with cutting-edge cloud solutions that drive innovation, efficiency, and growth
+- [Our Vision](/about): To be the global leader in cloud transformation, setting new standards in innovation and security
+- [Why Choose GenClouds](/about): Cloud-native expertise, security-first approach, 24/7 support, and AWS certified partnership
+- [Our Team](/about): Expert team with deep AWS knowledge and global presence
+
+## Resources
+- [Blog](/blog): Insights, trends, and strategies shaping the future of business and technology
+- [FAQs](/faqs): Frequently asked questions about our cloud services and solutions
+- [Support Center](/support-center): Comprehensive support with technical resources and documentation
+- [Security](/security): Information about our security practices and compliance standards
+
+## Tools & Technologies
+- **Cloud Platforms**: Amazon Web Services (AWS), Microsoft Azure, Google Cloud Platform (GCP), Oracle Cloud, Alibaba Cloud
+- **DevOps & CI/CD**: Kubernetes, Docker, Terraform, GitHub Actions, GitLab CI/CD, TeamCity
+- **Development Tools**: GitHub, GitLab, Various CI/CD platforms
+
+## Client Testimonials
+- **Goit Digital**: "GenCloud team was very professional and knowledgeable about their services. They helped our team improve our infrastructure in a very short period of time."
+- **Opploans**: "I've never worked with a team who was so responsive and so efficient and so professional! GenCloud have done the job so quickly and efficiently, they were amazing."
+- **Rockspring**: "GenCloud team was very skilled using AWS Admin. They helped us migrate to AWS. They were very impressive with how fast and diligent they worked."
+- **TechFlow Solutions**: "Working with GenCloud has been a game-changer for our business. Their expertise in cloud solutions is unmatched."
+- **DataVault Inc**: "The team at GenCloud is professional, responsive, and incredibly knowledgeable. Highly recommended!"
+
+## Contact
+- **United States Office**: 701 E Franklin Street, Suite 105 1796, Richmond, VA 23219, Phone: +1 938 240 3969
+- **Pakistan Office**: Barki Road Green City, Lahore, Pakistan, Phone: +92 334 7681921
+- **Email**: info@genclouds.com
+- **Website**: GenClouds.com
+
+## Optional
+- [Terms of Service](/terms): Legal information and terms
+- [Privacy Policy](/privacy): Data protection and privacy practices
+- [Careers](/careers): Join our team of cloud experts
+- [Partners](/partners): Partner with us for cloud solutions

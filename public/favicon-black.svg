@@ -1,0 +1,13 @@
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <!-- Black background -->
+  <rect x="0" y="0" width="32" height="32" fill="#000000" stroke="none"/>
+  
+  <!-- GenClouds logo - simplified cloud with "GC" text -->
+  <g fill="#ffffff">
+    <!-- Cloud shape -->
+    <path d="M8 18c-1.1 0-2-.9-2-2s.9-2 2-2c.2 0 .4 0 .6.1C9.1 12.4 10.8 11 12.8 11c1.4 0 2.6.7 3.2 1.8.3-.1.6-.1.9-.1 1.7 0 3.1 1.4 3.1 3.1 0 .2 0 .4-.1.6.6.4 1 1.1 1 1.9 0 1.3-1.1 2.4-2.4 2.4H8.3c-.1 0-.2 0-.3-.1z"/>
+    
+    <!-- "GC" text -->
+    <text x="16" y="24" font-family="Arial, sans-serif" font-size="8" font-weight="bold" text-anchor="middle" fill="#ffffff">GC</text>
+  </g>
+</svg>

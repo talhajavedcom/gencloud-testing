@@ -1,0 +1,80 @@
+export const servicesCards = [
+  {
+    title: 'AI/ML Development Services on AWS',
+    slug: 'ai-ml-development-services-on-aws',
+    icon: '/services/service1.png',
+    shortDescription: 'we help businesses harness the full potential of AWS’s powerful AI/ML ecosystem to create intelligent, scalable, and secure solutions.',
+  },
+  {
+    title: 'AI-Powered Chatbot and Virtual Assistant Solutions',
+    slug: 'ai-powered-chatbot-and-virtual-assistant-solutions',
+    icon: '/services/service2.png',
+        shortDescription: 'Our advanced AI-powered chatbot and virtual assistant solutions leverage AWS’s cutting-edge AI services to deliver intelligent, scalable, and secure solutions.',
+  },
+  {
+    title: 'AWS Infrastructure Modernization Services',
+    slug: 'aws-infrastructure-modernization-services',
+    icon: '/services/service3.png',
+    shortDescription: 'Our AWS infrastructure modernization services help businesses transform their legacy systems into cloud-native architectures, leveraging AWS’s powerful services and tools.',
+  },
+  {
+    title: 'Data Lake and Analytics Platform',
+    slug: 'data-lake-and-analytics-platform',
+    icon: '/services/service4.png',
+    shortDescription: 'Our data lake and analytics platform helps businesses store, analyze, and visualize data using AWS’s powerful services and tools.',
+  },
+  {
+    title: 'DevOps Automation and CI/CD Enablement',
+    slug: 'devops-automation-and-ci-cd-enablement',
+    icon: '/services/service5.png',
+    shortDescription: 'Our devops automation and CI/CD enablement services help businesses streamline their development lifecycle, leveraging AWS’s powerful services and tools.',
+  },
+  {
+    title: 'Disaster Recovery and Backup Solution',
+    slug: 'disaster-recovery-and-backup-solution',
+    icon: '/services/service6.png',
+    shortDescription: 'Our disaster recovery and backup solution helps businesses ensure business continuity and data security, leveraging AWS’s powerful services and tools.',
+  },
+  {
+    title: 'IoT Device Management and Data Processing Services',
+    slug: 'iot-device-management-and-data-processing-services',
+    icon: '/services/service7.png',
+    shortDescription: 'Our IoT device management and data processing services help businesses manage and process data from IoT devices, leveraging AWS’s powerful services and tools.',
+  },
+  {
+    title: 'On-Premise to AWS Cloud Migration Service',
+    slug: 'on-premise-to-aws-cloud-migration-service',
+    icon: '/services/service8.png',
+    shortDescription: 'Our on-premise to AWS cloud migration service helps businesses migrate their on-premise systems to AWS, leveraging AWS’s powerful services and tools.',
+  },
+  {
+    title: 'Scalable E-Commerce Platform on AWS',
+    slug: 'scalable-e-commerce-platform-on-aws',
+    icon: '/services/service9.png',
+    shortDescription: 'Our scalable e-commerce platform on AWS helps businesses build scalable, cost-effective, and secure e-commerce platforms, leveraging AWS’s powerful services and tools.',
+  },
+  {
+    title: 'Scalable Web and Mobile Platform Development',
+    slug: 'scalable-web-and-mobile-platform-development',
+    icon: '/services/service10.png',
+    shortDescription: 'Our scalable web and mobile platform development services help businesses build scalable, cost-effective, and secure web and mobile platforms, leveraging AWS’s powerful services and tools.',
+  },
+  {
+    title: 'Security and Compliance Framework',
+    slug: 'security-and-compliance-framework',
+    icon: '/services/service11.png',
+    shortDescription: 'Our security and compliance framework helps businesses ensure data security and compliance, leveraging AWS’s powerful services and tools.',
+  },
+  {
+    title: 'Serverless Web and API Backend ',
+    slug: 'serverless-web-and-api-backend',
+    icon: '/services/service12.png',
+    shortDescription: 'Our serverless web and API backend services help businesses build scalable, cost-effective, and secure web and API backends, leveraging AWS’s powerful services and tools.',
+  },
+  {
+    title: 'Well-Architected Review and Optimization ',
+    slug: 'well-architected-review-and-optimization',
+    icon: '/services/service13.png',
+    shortDescription: 'Our well-architected review and optimization services help businesses ensure their infrastructure is optimized for cost, performance, and security, leveraging AWS’s powerful services and tools.',
+  },
+];
